@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sample Web Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f6f8fa;
+      color: #222;
+    }
+    header {
+      background: #2d3748;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 2rem;
+    }
+    header nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+    header nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    header nav a:hover {
+      color: #ffd700;
+    }
+    .logo {
+      font-size: 1.7rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    main {
+      max-width: 800px;
+      margin: 2.5rem auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 24px rgba(60,80,120,0.07);
+      padding: 2rem 2.5rem;
+    }
+    main h2 {
+      margin-top: 0;
+      color: #2d3748;
+    }
+    .user-list {
+      list-style: none;
+      padding: 0;
+    }
+    .user-list li {
+      background: #f1f5f9;
+      margin-bottom: 1.2rem;
+      border-radius: 6px;
+      padding: 1.1rem 1.5rem;
+      box-shadow: 0 1px 4px rgba(80, 80, 100, 0.06);
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+    }
+    .user-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #cfd8dc;
+      margin-right: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      color: #374151;
+      font-weight: bold;
+      flex-shrink: 0;
+    }
+    footer {
+      background: #22223b;
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem 1.2rem 1rem;
+      margin-top: 3rem;
+      border-top: 4px solid #4a5568;
+      font-size: 1.08rem;
+      letter-spacing: 0.5px;
+      position: relative;
+    }
+    .footer-social {
+      margin-bottom: 1rem;
+    }
+    .footer-social a {
+      color: #ffd700;
+      margin: 0 0.9rem;
+      text-decoration: none;
+      font-size: 1.3rem;
+      transition: color 0.2s;
+    }
+    .footer-social a:hover {
+      color: #fff;
+    }
+
+    /* Responsive styles */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1rem;
+      }
+      .logo {
+        margin-bottom: 0.7rem;
+        font-size: 1.3rem;
+      }
+      header nav {
+        gap: 1.1rem;
+        width: 100%;
+      }
+      main {
+        padding: 1rem 0.7rem;
+        margin: 1rem;
+      }
+      .user-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+      }
+      .user-avatar {
+        margin-bottom: 0.7rem;
+        margin-right: 0;
+      }
+      footer {
+        padding: 1.4rem 0.5rem 1rem 0.5rem;
+        font-size: 0.97rem;
+      }
+      .footer-social a {
+        font-size: 1.2rem;
+        margin: 0 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MySite</div>
+    <nav>
+      <a href="#contact">Contact Us</a>
+      <a href="#inquiries">Inquiries</a>
+      <a href="#about">About Us</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Our Awesome Users</h2>
+    <p>Here's a quick look at four of our members:</p>
+    <ul class="user-list">
+      <li>
+        <div class="user-avatar">JS</div>
+        <div>
+          <strong>Jane Smith</strong> — Product Manager from Berlin.
+        </div>
+      </li>
+      <li>
+        <div class="user-avatar">AR</div>
+        <div>
+          <strong>Alex Ross</strong> — Full-stack Developer, loves open-source.
+        </div>
+      </li>
+      <li>
+        <div class="user-avatar">MK</div>
+        <div>
+          <strong>Maria Kwon</strong> — UX Designer, passionate about accessibility.
+        </div>
+      </li>
+      <li>
+        <div class="user-avatar">LC</div>
+        <div>
+          <strong>Liam Chen</strong> — DevOps Engineer, automating all the things!
+        </div>
+      </li>
+    </ul>
+  </main>
+  <footer>
+    <div class="footer-social">
+      <a href="https://twitter.com/" title="Twitter" target="_blank">&#x1F426;</a>
+      <a href="https://github.com/" title="GitHub" target="_blank">&#x1F5C3;</a>
+      <a href="mailto:contact@mysite.com" title="Email">&#x2709;</a>
+    </div>
+    <div>
+      Designed &amp; made with ❤️ by Copilot &amp; you. &copy; 2025 MySite.
+    </div>
+  </footer>
+</body>
+</html>
